@@ -1,0 +1,39 @@
+/* Classroom System — responsive interface */
+:root{--primary:#3346a8;--primary-dark:#253681;--accent:#13a89e;--ink:#182033;--muted:#667085;--line:#e6eaf2;--surface:#fff;--bg:#f4f6fb;--danger:#c03952}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.topbar{background:linear-gradient(110deg,#202e72,#394db4);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:15px max(22px,calc((100% - 1120px)/2));box-shadow:0 5px 18px #1d2b631f;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none;margin-left:17px;font-size:14px;opacity:.92;transition:.2s}
+.topbar a:hover{opacity:1;color:#b9fff4}
+.brand{font-size:21px!important;font-weight:800;letter-spacing:-.5px;margin-left:0!important}
+.topbar nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.who{border-left:1px solid #ffffff55;padding-left:16px;font-weight:600}
+.container{max-width:1120px;margin:34px auto;padding:0 22px}
+h1,h2,h3{letter-spacing:-.35px;color:#18264a}
+h2{font-size:25px;margin:0 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:24px;margin-bottom:18px;box-shadow:0 8px 25px #25365b0b}
+.card.narrow{max-width:440px;margin:55px auto}
+.card.item{display:flex;justify-content:space-between;align-items:center;color:inherit;text-decoration:none;gap:12px}
+.card.item:hover,.tile:hover{transform:translateY(-3px);box-shadow:0 13px 30px #263b7818}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:21px;text-decoration:none;color:inherit;box-shadow:0 5px 18px #25365b0b;transition:transform .2s,box-shadow .2s}
+.tile h3{margin:0 0 8px}.tile p{color:var(--muted);margin:5px 0}
+label{display:block;margin:15px 0 6px;font-weight:650;font-size:13px;color:#344054}
+label.check{font-weight:normal}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid #d5dbe7;border-radius:9px;background:#fff;font:inherit;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:#6477d8;box-shadow:0 0 0 3px #6477d81c}
+input[type=checkbox]{width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--primary);color:#fff;border:0;padding:11px 19px;border-radius:9px;cursor:pointer;margin-top:15px;font:600 14px inherit;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--primary-dark);transform:translateY(-1px)}
+.btn.danger{background:var(--danger)}
+.row{display:flex;gap:14px}.row>div{flex:1;min-width:0}
+form.inline{display:flex;gap:10px;align-items:center}form.inline .btn{margin-top:0;white-space:nowrap}
+.between{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.muted{color:var(--muted);font-size:14px}
+.badge{display:inline-block;background:#edf0f6;padding:4px 11px;border-radius:20px;font-size:12px;font-weight:650}
+.badge.green{background:#e1f7ed;color:#08784b}.badge.blue{background:#e8edff;color:#3548a4}.badge.red{background:#fde9ec;color:#a4263d}
+.ok,.alert{padding:12px 14px;border-radius:9px;margin:12px 0}.ok{background:#e4f8ee;color:#08784b}.alert{background:#fff0f1;color:#a4263d}
+.score{font-size:22px;margin:10px 0;font-weight:750}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{background:#f7f8fc;color:#46516b;font-size:13px}
+a{color:#3549aa} .password-wrap{display:flex;gap:8px;align-items:center}.password-wrap input{flex:1;min-width:0}.password-toggle{border:1px solid var(--line);background:#f7f8fc;border-radius:8px;padding:10px 12px;cursor:pointer;color:#344054}
+@media(max-width:700px){.topbar{padding:14px 18px;align-items:flex-start}.topbar nav{width:100%;gap:10px}.topbar nav a{margin:0}.who{border:0;padding:0}.container{margin:24px auto;padding:0 15px}.row{flex-direction:column;gap:0}form.inline{align-items:stretch;flex-direction:column}form.inline .btn{width:100%}.card{padding:18px}}
